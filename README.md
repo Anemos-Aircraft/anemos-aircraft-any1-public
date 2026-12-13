@@ -4,8 +4,6 @@
 
 # Anemos Aircraft
 
-[English](README.md) · [Русский](README.ru.md)
-
 **Anemos Aircraft** is a student aircraft design team at Selçuk University in Konya, Türkiye ([anemosaircraft.com](https://anemosaircraft.com)). We design, build, and flight-test small electric fixed-wing VTOL UAVs that take off and land vertically without a runway and cruise on a wing.
 
 This repository holds the public technical overview of **ANY1**. Our public brand assets and press kit live in [`Anemos-Aircraft/brand-public`](https://github.com/Anemos-Aircraft/brand-public).
