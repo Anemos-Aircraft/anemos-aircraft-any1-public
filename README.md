@@ -25,15 +25,16 @@ ANY1 is a modular electric tilt-tricopter VTOL UAV developed for **TEKNOFEST 202
 | Wingspan | `2.944 m` (`2 944 mm`) |
 | Overall length | `1.562 m` (`1 562 mm`) |
 | Wing area / Airfoil | `0.589 m²` (`SD7062`) |
-| Take-off mass | `~8.1 kg` (`MTOW ≤ 10 kg`) |
+| Take-off mass | `MTOW ≤ 10 kg` |
 | Payload bay | Swappable bay on centre of gravity, up to `1.0 kg` |
 | Cruise speed | `19 m/s` (`68 km/h`) |
-| Endurance | `60+ min` target (`80–88 min` cruise analysis; `120+ min` long-range mapping configuration) |
+| Endurance | `60+ min` target (`80–88 min` cruise analysis at `8.1 kg`; `120+ min` target for the long-range mapping configuration) |
 | Propulsion | `3 ×` brushless electric motors, `17″` carbon propellers |
 | Battery | `12S` Li-ion |
 | Avionics & flight control | `ArduPilot`, onboard mission computer, CAN bus, `LoRa 869 MHz` crew link, `Remote ID` |
 | Operating envelope | Wind up to `13 m/s`, field elevation up to `1 500 m`, `−10…+40 °C`, `IP53` |
-| Field assembly | Tool-free assembly in `≤ 15 min` from a transport case |
+| Field assembly | Target `≤ 15 min` from a transport case with basic hand tools; field fasteners are marked red, the battery cover opens without tools |
+| Nose camera | Behind a window flush with the fuselage skin |
 | Competition | `TEKNOFEST 2027` (`Uluslararası İHA — Serbest Görev`) |
 
 > **Note:** Figures reflect design-stage engineering estimates; final specifications will be confirmed through ground and flight testing.
